@@ -29,11 +29,11 @@ export async function sendSignupEmail({ toEmail, appUrl }) {
     body: JSON.stringify({
       from: fromEmail,
       to: [toEmail],
-      subject: 'Bem-vindo ao Buracos de Portugal!',
+      subject: 'Bem-vindo ao Vias Limpas!',
       html: `
         <div style="font-family: Arial, sans-serif; line-height: 1.5; color: #111;">
           <h2>Conta criada com sucesso</h2>
-          <p>Obrigado por te registares no Buracos de Portugal.</p>
+          <p>Obrigado por te registares no Vias Limpas.</p>
           <p>Para confirmares o email, abre esta página e introduz o código de 6 dígitos recebido no email da Neon Auth:</p>
           <p><a href="${verifyUrl}" target="_blank" rel="noreferrer">${verifyUrl}</a></p>
         </div>
